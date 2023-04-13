@@ -8,4 +8,4 @@ La api actúa como una capa entre tu aplicación y un servicio externo. Tu no ne
 Referencia:
 https://rapidapi.com/blog/how-to-use-an-api-with-python/
 
-* [REST API](https://github.com/EllyABB/HowToUseAn_API/wiki/_Sidebar-REST-API)
+* [REST API](https://github.com/EllyABB/HowToUseAn_API/wiki/REST-API)
